@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "alexscaves:vanilla_ice_cream"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "alexscaves:vanilla_ice_cream_scoop"
+  }
+}

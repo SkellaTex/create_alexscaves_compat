@@ -1,0 +1,14 @@
+{
+  "type": "create_alexscaves_compat:corroding",
+  "ingredients": [
+    {
+      "item": "alexscaves:metal_scaffolding"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:rusty_scaffolding",
+      "count": 1
+    }
+  ]
+}

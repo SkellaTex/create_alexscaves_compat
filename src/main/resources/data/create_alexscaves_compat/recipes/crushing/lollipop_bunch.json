@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:lollipop_bunch"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "item": "alexscaves:sprinkles"
+    },
+    {
+      "chance": 0.25,
+      "item": "minecraft:sugar"
+    }
+  ]
+}

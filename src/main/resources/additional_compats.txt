@@ -1,0 +1,65 @@
+ADDONS:
+
+Create: Alloyed
+- all steel blocks and items are now affected by magnets, and steel tools/weapons work with the Galena Gauntlet as well
+
+Create: Aquatic Ambitions
+- added channeling recipes for converting Deepslate into Abyssmarine, Slimeballs into Bioluminesscence, Fertilizer into Marine Snow, Mud into Muck and Diamonds into Pearls
+- added mixing recipe for creating Marine Snow from Guano, Prismarine Shards and Calcium Rich Powder
+- washing Muck can additionally yield a Spiky Shell if the mod is loaded
+
+Create Crafts & Additions
+- made several items affected by magnets
+- added recipe for charging Galena into Energized Galena
+- added rolling recipe for turning Scrap Metal into Metal Rebar
+- disabled Electrum Ingot recipe if Oreganized is loaded
+
+Create: Garnished
+- added bulk dying recipes for Radon Lamps, Rock Candy, Gelatin, Sweetish Fish and Gummy Rings
+- Raw Polar Bear Meat now provides additional saturation with Primordial Armor
+- added filling recipe for converting Large Peppermint into Frostmint with Potions of Freezing
+
+Create: New Age
+- Hazmat Armor now protects against reactor "radiation" (leather no longer works)
+- Uranium Rods now work as reactor fuel
+- Uranium Rods can now be used to craft Reactor Rods
+- made certain blocks and items affected by magnets
+
+-----------------------------------------------------------------------------------------------------------------------
+
+MISC:
+
+Farmer's Delight
+- raw meat (including sushi) now provides additional saturation with Primordial Armor
+- made a few blocks and items affected by magnets
+- reduced Rainbounce Boots bounce effect on Safety Nets
+- added cooking recipes for Primordial Soup and Seething Stew
+- Primal Magma now counts as a heat source for the Cooking Pot
+
+Oreganized
+- replaced Iron Nuggets from Galena and Packed Galena crushing recipes with Crushed Raw Lead, Lead & Silver Nuggets
+- made Shrapnel Bomb Minecarts affected by magnets
+(also has compatibility recipes with Spelunkery)
+
+Spelunkery
+- adds alternate recipe for crushing Guanostone Redstone Ore
+- replaced Iron Nuggets from several recipes with Raw Iron Nuggets
+- Crushing Limestone now also drops Coal Lumps
+(also has compatibility recipes with Oreganized)
+
+Snowy Spirit
+- added heated mixing recipe for creating Gingerbread Blocks
+- added recipe for milling Gingerbread Flowers
+(mod still has content overlap)
+
+Neapolitan
+- Ice Cream recipes use Ice Cubes instead of Ice Blocks
+- Vanilla Ice Cream uses Dried Vanilla instead of Sugar
+- added alternate crafting recipes for making Chocolate and Vanilla Ice Cream with Ice Cream Scoops
+(mod still has a lot of content overlap)
+
+Windswept!
+- added heated mixing recipes for creating Alex's Caves Gingerbread Blocks
+- if Windswept Integration is also loaded, Snowy Spirit Gingerbread Block mixing recipe is now disabled
+- retextured Wooden Chocolate Bucket to fix Alex's Caves color palette
+

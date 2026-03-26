@@ -1,0 +1,29 @@
+{
+  "conditions": [
+    {
+      "modid": "spelunkery",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "alexscaves:metal_swarf"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.5,
+      "item": "minecraft:raw_iron"
+    },
+    {
+      "count": 3,
+      "chance": 0.3,
+      "item": "spelunkery:raw_iron_nugget"
+    },
+    {
+      "chance": 0.25,
+      "item": "minecraft:flint"
+    }
+  ]
+}

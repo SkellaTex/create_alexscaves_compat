@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "modid": "create_aquatic_ambitions",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "alexscaves:muck"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.33,
+      "item": "minecraft:bone"
+    },
+    {
+      "chance": 0.25,
+      "item": "create_aquatic_ambitions:spiky_shell"
+    },
+    {
+      "chance": 0.2,
+      "item": "alexscaves:sea_glass_shards"
+    },
+    {
+      "chance": 0.1,
+      "item": "alexscaves:mussel"
+    },
+    {
+      "chance": 0.02,
+      "item": "alexscaves:pearl"
+    }
+  ]
+}

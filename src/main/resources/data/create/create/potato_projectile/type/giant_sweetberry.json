@@ -1,0 +1,15 @@
+{
+  "damage": 5,
+  "items": "alexscaves:giant_sweetberry",
+  "knockback": 0.5,
+  "on_block_hit": {
+    "type": "create:place_block_on_ground",
+    "block": "alexscaves:giant_sweetberry"
+  },
+  "reload_ticks": 10,
+  "render_mode": {
+    "type": "create:tumble"
+  },
+  "sound_pitch": 1.0,
+  "velocity_multiplier": 1.0
+}

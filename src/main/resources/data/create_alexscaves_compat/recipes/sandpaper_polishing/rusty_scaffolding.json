@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "alexscaves:rusty_scaffolding"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:metal_scaffolding"
+    }
+  ]
+}

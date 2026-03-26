@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "modid": "spelunkery",
+        "type": "forge:mod_loaded"
+      }
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:guanostone_redstone_ore"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "count": 7,
+      "item": "minecraft:redstone"
+    },
+    {
+      "chance": 0.5,
+      "item": "minecraft:redstone"
+    },
+    {
+      "chance": 0.75,
+      "item": "create:experience_nugget"
+    },
+    {
+      "chance": 0.125,
+      "item": "alexscaves:guanostone"
+    }
+  ]
+}

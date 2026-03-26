@@ -1,0 +1,13 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "alexscaves:porous_coprolith"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:peering_coprolith"
+    }
+  ]
+}

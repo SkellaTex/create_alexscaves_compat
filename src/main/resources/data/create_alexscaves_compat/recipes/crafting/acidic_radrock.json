@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "RAR",
+    " R "
+  ],
+  "key": {
+    "R": {
+      "item": "alexscaves:radrock"
+    },
+    "A": {
+      "item": "alexscaves:acid_bucket"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "alexscaves:acidic_radrock"
+  }
+}

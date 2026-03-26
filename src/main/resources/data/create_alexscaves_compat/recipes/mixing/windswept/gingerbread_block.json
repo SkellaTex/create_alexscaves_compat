@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "modid": "windswept",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:dough"
+    },
+    {
+      "tag": "forge:dough"
+    },
+    {
+      "item": "windswept:ginger_root"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:gingerbread_block",
+      "count": 2
+    }
+  ]
+}

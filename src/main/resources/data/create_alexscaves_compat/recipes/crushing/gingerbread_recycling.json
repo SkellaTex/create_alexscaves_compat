@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:gingerbread_blocks"
+    }
+  ],
+  "processingTime": 200,
+  "results": [
+    {
+      "item": "alexscaves:gingerbread_crumbs"
+    },
+    {
+      "chance": 0.75,
+      "item": "alexscaves:gingerbread_crumbs"
+    }
+  ]
+}

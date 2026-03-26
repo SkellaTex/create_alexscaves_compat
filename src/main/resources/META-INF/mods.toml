@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="*"
+license="MIT License"
+
+[[mods]]
+modId="create_alexscaves_compat"
+version="1.6.0"
+displayName="Create: Alex's Caves Compat"
+logoFile="pack.png"
+authors="SkellaTex"
+description='''Adds compatibility between Create and Alex's Caves'''
+
+[[dependencies.create_alexscaves_compat]]
+modId="forge"
+mandatory=true
+versionRange="*"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.create_alexscaves_compat]]
+modId="minecraft"
+mandatory=true
+versionRange="1.20.1"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.create_alexscaves_compat]]
+modId="create"
+mandatory=true
+versionRange="*"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.create_alexscaves_compat]]
+modId="alexscaves"
+mandatory=true
+versionRange="*"
+ordering="AFTER"
+side="BOTH"

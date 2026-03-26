@@ -1,0 +1,15 @@
+{
+  "type": "create:mixing",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:chocolate_blocks"
+    }
+  ],
+  "results": [
+    {
+      "amount": 1000,
+      "fluid": "create:chocolate"
+    }
+  ]
+}

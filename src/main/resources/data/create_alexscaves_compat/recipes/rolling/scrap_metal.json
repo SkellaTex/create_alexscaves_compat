@@ -1,0 +1,16 @@
+{
+	"conditions": [
+		{
+			"modid": "createaddition",
+			"type": "forge:mod_loaded"
+		}
+	],
+	"type":"createaddition:rolling",
+	"input": {
+      	"item": "alexscaves:scrap_metal"
+	},
+	"result": {
+		"item": "alexscaves:metal_rebar",
+		"count": 2
+	}
+}

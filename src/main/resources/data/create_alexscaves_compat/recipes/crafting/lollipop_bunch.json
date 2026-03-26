@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R",
+    "A",
+    "A"
+  ],
+  "key": {
+    "R": {
+      "tag": "alexscaves:rock_candies"
+    },
+    "A": {
+      "item": "alexscaves:stripped_candy_cane_pole"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "alexscaves:lollipop_bunch"
+  }
+}

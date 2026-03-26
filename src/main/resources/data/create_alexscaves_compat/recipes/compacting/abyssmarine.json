@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "alexscaves:muck"
+    },
+    {
+      "item": "minecraft:prismarine"
+    },
+    {
+      "amount": 100,
+      "fluid": "minecraft:lava",
+      "nbt": {}
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "alexscaves:abyssmarine"
+    }
+  ]
+}

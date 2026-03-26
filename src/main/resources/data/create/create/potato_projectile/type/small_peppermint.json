@@ -1,0 +1,15 @@
+{
+  "damage": 5,
+  "items": "alexscaves:small_peppermint",
+  "knockback": 0.5,
+  "on_block_hit": {
+    "type": "create:place_block_on_ground",
+    "block": "alexscaves:small_peppermint"
+  },
+  "reload_ticks": 6,
+  "render_mode": {
+    "type": "create:tumble"
+  },
+  "sound_pitch": 0.7,
+  "velocity_multiplier": 1.0
+}

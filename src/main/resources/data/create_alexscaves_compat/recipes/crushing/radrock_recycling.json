@@ -1,0 +1,15 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:radrock_blocks"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "chance": 0.2,
+      "item": "alexscaves:uranium_shard"
+    }
+  ]
+}

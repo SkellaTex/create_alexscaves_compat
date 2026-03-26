@@ -1,0 +1,13 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "create:tree_fertilizer"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:fertilizer"
+    }
+  ]
+}

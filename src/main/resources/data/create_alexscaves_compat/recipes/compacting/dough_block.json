@@ -1,0 +1,27 @@
+{
+  "type": "create:compacting",
+  "heatRequirement": "heated",
+  "ingredients": [
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "tag": "forge:dough/wheat"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:dough_block",
+      "count": 2
+    }
+  ]
+}

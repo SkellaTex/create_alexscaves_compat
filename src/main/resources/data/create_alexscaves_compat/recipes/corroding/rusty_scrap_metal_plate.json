@@ -1,0 +1,14 @@
+{
+  "type": "create_alexscaves_compat:corroding",
+  "ingredients": [
+    {
+      "item": "alexscaves:scrap_metal_plate"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:rusty_scrap_metal_plate",
+      "count": 1
+    }
+  ]
+}

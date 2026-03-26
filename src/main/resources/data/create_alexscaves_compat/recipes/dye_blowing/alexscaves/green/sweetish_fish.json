@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "modid": "garnished",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "garnished:green_dye_blowing",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:sweetish_fish"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:sweetish_fish_green",
+      "count": 1
+    }
+  ]
+}

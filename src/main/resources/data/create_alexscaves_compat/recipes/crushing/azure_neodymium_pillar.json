@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:azure_neodymium_pillar"
+    }
+  ],
+  "processingTime": 350,
+  "results": [
+    {
+      "count": 2,
+      "item": "alexscaves:raw_azure_neodymium"
+    },
+    {
+      "chance": 0.5,
+      "item": "alexscaves:raw_azure_neodymium"
+    }
+  ]
+}

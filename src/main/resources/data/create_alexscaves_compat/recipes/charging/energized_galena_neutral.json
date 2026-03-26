@@ -1,0 +1,19 @@
+{
+	"conditions": [
+		{
+			"modid": "createaddition",
+			"type": "forge:mod_loaded"
+		}
+	],
+	"type":"createaddition:charging",
+	"input": {
+      	"item": "alexscaves:galena",
+		"count": 1
+	},
+	"result": {
+		"item": "alexscaves:energized_galena_neutral",
+		"count": 1
+	},
+	"energy": 4000,
+	"maxChargeRate": 200
+}

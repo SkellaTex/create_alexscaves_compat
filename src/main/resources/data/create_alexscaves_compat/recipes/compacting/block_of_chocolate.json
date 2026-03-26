@@ -1,0 +1,14 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "amount": 1000,
+      "fluid": "create:chocolate"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:block_of_chocolate"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "type": "create:haunting",
+  "ingredients": [
+    {
+      "item": "alexscaves:ink_bomb"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:glow_ink_bomb"
+    }
+  ]
+}

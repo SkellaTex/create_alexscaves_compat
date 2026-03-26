@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "alexscaves:rusty_scrap_metal_plate"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:scrap_metal_plate"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "alexscaves:radrock"
+    },
+    {
+      "amount": 250,
+      "fluid": "alexscaves:acid"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:acidic_radrock"
+    }
+  ]
+}

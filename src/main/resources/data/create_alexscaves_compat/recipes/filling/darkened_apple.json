@@ -1,0 +1,27 @@
+{
+  "conditions": [
+    {
+      "modid": "garnished",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:golden_apple"
+    },
+    {
+      "amount": 25,
+      "fluid": "create:potion",
+      "nbt": {
+        "Bottle": "REGULAR",
+        "Potion": "minecraft:blindness"
+      }
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:darkened_apple"
+    }
+  ]
+}

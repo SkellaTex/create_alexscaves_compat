@@ -1,0 +1,19 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "alexscaves:flytrap"
+    }
+  ],
+  "processingTime": 50,
+  "results": [
+    {
+      "count": 2,
+      "item": "minecraft:lime_dye"
+    },
+    {
+      "chance": 0.5,
+      "item": "minecraft:red_dye"
+    }
+  ]
+}

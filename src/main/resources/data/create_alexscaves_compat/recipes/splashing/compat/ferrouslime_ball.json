@@ -1,0 +1,24 @@
+{
+  "conditions": [
+    {
+      "modid": "spelunkery",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "alexscaves:ferrouslime_ball"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:slime_ball"
+    },
+    {
+      "chance": 0.25,
+      "count": 3,
+      "item": "spelunkery:raw_iron_nugget"
+    }
+  ]
+}

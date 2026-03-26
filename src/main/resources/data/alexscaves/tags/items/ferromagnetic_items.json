@@ -1,0 +1,445 @@
+{
+  "__comment": "all items pulled or pushed by magnets.",
+  "values": [
+    {
+      "id": "create:crushed_raw_iron",
+      "required": false
+    },
+    {
+      "id": "create:iron_sheet",
+      "required": false
+    },
+    {
+      "id": "create:propeller",
+      "required": false
+    },
+    {
+      "id": "create:whisk",
+      "required": false
+    },
+    {
+      "id": "create:netherite_diving_helmet",
+      "required": false
+    },
+    {
+      "id": "create:netherite_backtank",
+      "required": false
+    },
+    {
+      "id": "create:netherite_diving_boots",
+      "required": false
+    },
+    {
+      "id": "create:minecart_coupling",
+      "required": false
+    },
+    {
+      "id": "create:blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:empty_blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_block",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_block",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:ornate_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:ornate_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:filter",
+      "required": false
+    },
+    {
+      "id": "create:metal_bracket",
+      "required": false
+    },
+    {
+      "id": "create:metal_girder",
+      "required": false
+    },
+    {
+      "id": "create:item_vault",
+      "required": false
+    },
+    {
+      "id": "create:item_hatch",
+      "required": false
+    },
+    {
+      "id": "create:packager",
+      "required": false
+    },
+    {
+      "id": "create:repackager",
+      "required": false
+    },
+    {
+      "id": "create:schematicannon",
+      "required": false
+    },
+    {
+      "id": "create:encased_fan",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_press",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_mixer",
+      "required": false
+    },
+    {
+      "id": "create:chute",
+      "required": false
+    },
+    {
+      "id": "create:smart_chute",
+      "required": false
+    },
+    {
+      "id": "create:speedometer",
+      "required": false
+    },
+    {
+      "id": "create:stressometer",
+      "required": false
+    },
+    {
+      "id": "create:fluid_valve",
+      "required": false
+    },
+    {
+      "id": "create:item_drain",
+      "required": false
+    },
+    {
+      "id": "create:portable_fluid_interface",
+      "required": false
+    },
+    {
+      "id": "create:rope_pulley",
+      "required": false
+    },
+    {
+      "id": "create:elevator_pulley",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_drill",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_saw",
+      "required": false
+    },
+    {
+      "id": "create:portable_storage_interface",
+      "required": false
+    },
+    {
+      "id": "create:redstone_contact",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_harvester",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_plough",
+      "required": false
+    },
+    {
+      "id": "create:track_station",
+      "required": false
+    },
+    {
+      "id": "create:redstone_requester",
+      "required": false
+    },
+    {
+      "id": "create:precision_mechanism",
+      "required": false
+    },
+    {
+      "id": "create:electron_tube",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_block",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_casing",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_scaffolding",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_door",
+      "required": false
+    },
+    {
+      "id": "alloyed:locked_steel_door",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet_metal",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet_stairs",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet_slab",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_bars",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_trapdoor",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_ladder",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_mesh_fence",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_ingot",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_nugget",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sword",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_axe",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_shovel",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_hoe",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_shears",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_fishing_rod",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_helmet",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_leggings",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_boots",
+      "required": false
+    },
+    {
+      "id": "oreganized:shrapnel_bomb_minecart",
+      "required": false
+    },
+    {
+      "id": "createaddition:electric_motor",
+      "required": false
+    },
+    {
+      "id": "createaddition:alternator",
+      "required": false
+    },
+    {
+      "id": "createaddition:rolling_mill",
+      "required": false
+    },
+    {
+      "id": "createaddition:barbed_wire",
+      "required": false
+    },
+    {
+      "id": "createaddition:portable_energy_interface",
+      "required": false
+    },
+    {
+      "id": "createaddition:iron_wire",
+      "required": false
+    },
+    {
+      "id": "createaddition:spool",
+      "required": false
+    },
+    {
+      "id": "createaddition:copper_spool",
+      "required": false
+    },
+    {
+      "id": "createaddition:gold_spool",
+      "required": false
+    },
+    {
+      "id": "createaddition:electrum_spool",
+      "required": false
+    },
+    {
+      "id": "createaddition:festive_spool",
+      "required": false
+    },
+    {
+      "id": "createaddition:iron_rod",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:iron_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:netherite_knife",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:skillet",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooking_pot",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stove",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reinforced_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_motor_extension",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_motor_extension",
+      "required": false
+    },
+    {
+      "id": "create_new_age:magnetite_block",
+      "required": false
+    },
+    {
+      "id": "create_new_age:redstone_magnet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:layered_magnet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:fluxuated_magnetite",
+      "required": false
+    },
+    {
+      "id": "create_new_age:netherite_magnet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:heater",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_solar_heating_plate",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_solar_heating_plate",
+      "required": false
+    },
+    {
+      "id": "create_new_age:overcharged_iron",
+      "required": false
+    },
+    {
+      "id": "create_new_age:overcharged_iron_sheet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:blank_circuit",
+      "required": false
+    },
+    {
+      "id": "create_new_age:copper_circuit",
+      "required": false
+    },
+    {
+      "id": "create_new_age:overcharged_iron_wire",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "create:milling",
+  "ingredients": [
+    {
+      "item": "alexscaves:fiddlehead"
+    }
+  ],
+  "processingTime": 50,
+  "results": [
+    {
+      "item": "minecraft:lime_dye"
+    },
+    {
+      "chance": 0.25,
+      "item": "minecraft:lime_dye"
+    }
+  ]
+}

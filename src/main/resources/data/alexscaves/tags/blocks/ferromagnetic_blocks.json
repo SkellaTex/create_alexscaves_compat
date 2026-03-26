@@ -1,0 +1,269 @@
+{
+  "__comment": "all items pulled or pushed by magnets.",
+  "values": [
+    {
+      "id": "create:blaze_burner",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_block",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:industrial_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_block",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_window",
+      "required": false
+    },
+    {
+      "id": "create:weathered_iron_window_pane",
+      "required": false
+    },
+    {
+      "id": "create:metal_bracket",
+      "required": false
+    },
+    {
+      "id": "create:metal_girder",
+      "required": false
+    },
+    {
+      "id": "create:item_vault",
+      "required": false
+    },
+    {
+      "id": "create:item_hatch",
+      "required": false
+    },
+    {
+      "id": "create:packager",
+      "required": false
+    },
+    {
+      "id": "create:repackager",
+      "required": false
+    },
+    {
+      "id": "create:schematicannon",
+      "required": false
+    },
+    {
+      "id": "create:encased_fan",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_press",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_mixer",
+      "required": false
+    },
+    {
+      "id": "create:chute",
+      "required": false
+    },
+    {
+      "id": "create:smart_chute",
+      "required": false
+    },
+    {
+      "id": "create:speedometer",
+      "required": false
+    },
+    {
+      "id": "create:stressometer",
+      "required": false
+    },
+    {
+      "id": "create:fluid_valve",
+      "required": false
+    },
+    {
+      "id": "create:item_drain",
+      "required": false
+    },
+    {
+      "id": "create:portable_fluid_interface",
+      "required": false
+    },
+    {
+      "id": "create:rope_pulley",
+      "required": false
+    },
+    {
+      "id": "create:elevator_pulley",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_drill",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_saw",
+      "required": false
+    },
+    {
+      "id": "create:portable_storage_interface",
+      "required": false
+    },
+    {
+      "id": "create:redstone_contact",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_harvester",
+      "required": false
+    },
+    {
+      "id": "create:mechanical_plough",
+      "required": false
+    },
+    {
+      "id": "create:track_station",
+      "required": false
+    },
+    {
+      "id": "create:redstone_requester",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_block",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_casing",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_scaffolding",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_door",
+      "required": false
+    },
+    {
+      "id": "alloyed:locked_steel_door",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet_metal",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet_stairs",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_sheet_slab",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_bars",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_trapdoor",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_ladder",
+      "required": false
+    },
+    {
+      "id": "alloyed:steel_mesh_fence",
+      "required": false
+    },
+    {
+      "id": "createaddition:electric_motor",
+      "required": false
+    },
+    {
+      "id": "createaddition:alternator",
+      "required": false
+    },
+    {
+      "id": "createaddition:rolling_mill",
+      "required": false
+    },
+    {
+      "id": "createaddition:barbed_wire",
+      "required": false
+    },
+    {
+      "id": "createaddition:portable_energy_interface",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:cooking_pot",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:stove",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:reinforced_motor",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_motor_extension",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_motor_extension",
+      "required": false
+    },
+    {
+      "id": "create_new_age:magnetite_block",
+      "required": false
+    },
+    {
+      "id": "create_new_age:redstone_magnet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:layered_magnet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:fluxuated_magnetite",
+      "required": false
+    },
+    {
+      "id": "create_new_age:netherite_magnet",
+      "required": false
+    },
+    {
+      "id": "create_new_age:heater",
+      "required": false
+    },
+    {
+      "id": "create_new_age:basic_solar_heating_plate",
+      "required": false
+    },
+    {
+      "id": "create_new_age:advanced_solar_heating_plate",
+      "required": false
+    }
+  ]
+}

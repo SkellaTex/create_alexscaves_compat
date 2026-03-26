@@ -1,0 +1,14 @@
+{
+  "type": "create_alexscaves_compat:corroding",
+  "ingredients": [
+    {
+      "item": "alexscaves:metal_rebar"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:rusty_rebar",
+      "count": 1
+    }
+  ]
+}

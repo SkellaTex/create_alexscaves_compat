@@ -1,0 +1,26 @@
+{
+  "type": "create:splashing",
+  "ingredients": [
+    {
+      "item": "alexscaves:guano_block"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.33,
+      "item": "alexscaves:thornwood_branch"
+    },
+    {
+      "chance": 0.25,
+      "item": "alexscaves:moth_dust"
+    },
+    {
+      "chance": 0.2,
+      "item": "alexscaves:corrodent_teeth"
+    },
+    {
+      "chance": 0.1,
+      "item": "alexscaves:dark_tatters"
+    }
+  ]
+}

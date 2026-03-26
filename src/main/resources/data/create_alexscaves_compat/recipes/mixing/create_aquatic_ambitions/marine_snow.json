@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "modid": "create_aquatic_ambitions",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "create_aquatic_ambitions:calcium_rich_powder"
+    },
+    {
+      "item": "alexscaves:guano"
+    },
+    {
+      "item": "minecraft:prismarine_shard"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "item": "alexscaves:marine_snow"
+    }
+  ]
+}

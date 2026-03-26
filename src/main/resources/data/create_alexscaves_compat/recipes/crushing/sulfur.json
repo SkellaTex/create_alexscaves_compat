@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:sulfur"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "count": 8,
+      "item": "alexscaves:sulfur_dust"
+    },
+    {
+      "chance": 0.5,
+      "item": "alexscaves:sulfur_dust"
+    }
+  ]
+}

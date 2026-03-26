@@ -1,0 +1,26 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "alexscaves:rock_candies"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "count": 3,
+      "item": "alexscaves:sprinkles"
+    },
+    {
+      "chance": 0.5,
+      "item": "alexscaves:sprinkles"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "chance": 0.8,
+      "item": "alexscaves:peppermint_powder"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "conditions": [
+    {
+      "modid": "spelunkery",
+      "type": "forge:mod_loaded"
+    },
+    {
+      "type": "forge:not",
+      "value": {
+        "modid": "oreganized",
+        "type": "forge:mod_loaded"
+      }
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:galena_blocks"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "chance": 0.11,
+      "item": "spelunkery:raw_iron_nugget"
+    }
+  ]
+}

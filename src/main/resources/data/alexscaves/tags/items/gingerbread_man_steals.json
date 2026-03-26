@@ -1,0 +1,21 @@
+{
+  "__comment": "all items that gingerbread men will steal from mobs. If 9 of these fill a barrel, a gingerbread armor piece will be created.",
+  "values": [
+    {
+      "id": "create:bar_of_chocolate",
+      "required": false
+    },
+    {
+      "id": "create:chocolate_glazed_berries",
+      "required": false
+    },
+    {
+      "id": "create:sweet_roll",
+      "required": false
+    },
+    {
+      "id": "create:honeyed_apple",
+      "required": false
+    }
+  ]
+}

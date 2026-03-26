@@ -1,0 +1,19 @@
+{
+  "conditions": [
+    {
+      "modid": "create_aquatic_ambitions",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create_aquatic_ambitions:channeling",
+  "ingredients": [
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:pearl"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "create_alexscaves_compat:corroding",
+  "ingredients": [
+    {
+      "item": "minecraft:copper_block"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:oxidized_copper",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "conditions": [
+    {
+      "modid": "garnished",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "garnished:yellow_dye_blowing",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:gummy_rings"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:gummy_ring_yellow",
+      "count": 1
+    }
+  ]
+}

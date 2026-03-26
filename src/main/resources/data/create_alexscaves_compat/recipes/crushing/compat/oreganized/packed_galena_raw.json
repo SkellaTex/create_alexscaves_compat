@@ -1,0 +1,36 @@
+{
+  "conditions": [
+    {
+      "modid": "oreganized",
+      "type": "forge:mod_loaded"
+    },
+    {
+      "modid": "spelunkery",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:packed_galena"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "count": 3,
+      "chance": 0.75,
+      "item": "create:crushed_raw_lead"
+    },
+    {
+      "count": 3,
+      "chance": 0.75,
+      "item": "spelunkery:raw_lead_nugget"
+    },
+    {
+      "chance": 0.45,
+      "count": 3,
+      "item": "spelunkery:raw_silver_nugget"
+    }
+  ]
+}

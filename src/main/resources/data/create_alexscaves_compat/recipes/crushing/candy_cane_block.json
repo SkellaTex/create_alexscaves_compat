@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:candy_cane_block"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "count": 7,
+      "item": "alexscaves:peppermint_powder"
+    },
+    {
+      "chance": 0.5,
+      "item": "alexscaves:peppermint_powder"
+    }
+  ]
+}

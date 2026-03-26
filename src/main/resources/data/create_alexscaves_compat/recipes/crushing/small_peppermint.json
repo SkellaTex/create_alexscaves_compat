@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:small_peppermint"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "count": 3,
+      "item": "alexscaves:peppermint_powder"
+    },
+    {
+      "chance": 0.5,
+      "item": "alexscaves:peppermint_powder"
+    }
+  ]
+}

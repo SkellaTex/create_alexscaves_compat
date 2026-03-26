@@ -1,0 +1,26 @@
+{
+  "conditions": [
+    {
+      "modid": "neapolitan",
+      "type": "forge:mod_loaded"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "alexscaves:vanilla_ice_cream_scoop"
+    },
+    {
+      "item": "alexscaves:vanilla_ice_cream_scoop"
+    },
+    {
+      "item": "alexscaves:vanilla_ice_cream_scoop"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "neapolitan:vanilla_ice_cream"
+  }
+}

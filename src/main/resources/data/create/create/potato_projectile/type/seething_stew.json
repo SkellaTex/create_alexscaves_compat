@@ -1,0 +1,23 @@
+{
+  "damage": 3,
+  "drop_stack": {
+    "Count": 1,
+    "id": "minecraft:bowl"
+  },
+  "items": "alexscaves:seething_stew",
+  "knockback": 0.2,
+  "on_entity_hit": {
+    "type": "create:potion_effect",
+    "effect": "alexscaves:rage",
+    "level": 1,
+    "recoverable": true,
+    "ticks": 2200
+  },
+  "reload_ticks": 40,
+  "render_mode": {
+    "type": "create:toward_motion",
+    "spin": 1.0,
+    "sprite_angle_offset": 140
+  },
+  "velocity_multiplier": 0.8
+}

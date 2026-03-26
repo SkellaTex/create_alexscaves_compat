@@ -1,0 +1,13 @@
+{
+  "type": "create:sandpaper_polishing",
+  "ingredients": [
+    {
+      "item": "alexscaves:rusty_rebar"
+    }
+  ],
+  "results": [
+    {
+      "item": "alexscaves:metal_rebar"
+    }
+  ]
+}

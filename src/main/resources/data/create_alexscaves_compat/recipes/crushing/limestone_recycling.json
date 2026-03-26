@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "type": "forge:not",
+      "value": {
+        "modid": "spelunkery",
+        "type": "forge:mod_loaded"
+      }
+    }
+  ],
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "create_alexscaves_compat:limestone_blocks"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "chance": 0.8,
+      "count": 3,
+      "item": "minecraft:bone_meal"
+    },
+    {
+      "chance": 0.4,
+      "item": "minecraft:coal"
+    },
+    {
+      "chance": 0.02,
+      "item": "minecraft:nautilus_shell"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "damage": 5,
+  "items": "alexscaves:radgill",
+  "knockback": 0.7,
+  "on_entity_hit": {
+    "type": "create:potion_effect",
+    "effect": "alexscaves:irradiated",
+    "level": 1,
+    "recoverable": true,
+    "ticks": 2000
+  },
+  "render_mode": {
+    "type": "create:toward_motion",
+    "spin": 1.0,
+    "sprite_angle_offset": 140
+  },
+  "sound_pitch": 1.3,
+  "sticky": true,
+  "velocity_multiplier": 1.25
+}

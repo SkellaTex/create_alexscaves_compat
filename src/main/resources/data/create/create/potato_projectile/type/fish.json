@@ -1,0 +1,30 @@
+{
+  "damage": 4,
+  "items": [
+    "minecraft:cod",
+    "minecraft:cooked_cod",
+    "minecraft:salmon",
+    "minecraft:cooked_salmon",
+    "minecraft:tropical_fish",
+    "alexscaves:cooked_radgill",
+    "alexscaves:lanternfish",
+    "alexscaves:cooked_lanternfish",
+    "alexscaves:tripodfish",
+    "alexscaves:cooked_tripodfish",
+    "alexscaves:sea_pig",
+    "alexscaves:sweetish_fish_red",
+    "alexscaves:sweetish_fish_green",
+    "alexscaves:sweetish_fish_blue",
+    "alexscaves:sweetish_fish_yellow",
+    "alexscaves:sweetish_fish_pink"
+  ],
+  "knockback": 0.6,
+  "render_mode": {
+    "type": "create:toward_motion",
+    "spin": 1.0,
+    "sprite_angle_offset": 140
+  },
+  "sound_pitch": 1.3,
+  "sticky": true,
+  "velocity_multiplier": 1.3
+}

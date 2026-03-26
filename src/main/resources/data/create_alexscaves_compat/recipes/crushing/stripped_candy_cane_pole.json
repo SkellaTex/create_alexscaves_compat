@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:stripped_candy_cane_pole"
+    }
+  ],
+  "processingTime": 150,
+  "results": [
+    {
+      "count": 5,
+      "item": "minecraft:sugar"
+    },
+    {
+      "chance": 0.5,
+      "item": "minecraft:sugar"
+    }
+  ]
+}
