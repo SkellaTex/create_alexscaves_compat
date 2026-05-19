@@ -4,7 +4,7 @@ license="MIT License"
 
 [[mods]]
 modId="create_alexscaves_compat"
-version="1.6.0"
+version="1.6.1"
 displayName="Create: Alex's Caves Compat"
 logoFile="pack.png"
 authors="SkellaTex"

@@ -440,6 +440,114 @@
     {
       "id": "create_new_age:overcharged_iron_wire",
       "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_sword",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_axe",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_pickaxe",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_shovel",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_hoe",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_knife",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_shears",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_helmet",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_chestplate",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_leggings",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_iron_boots",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_chainmail_helmet",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_chainmail_chestplate",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_chainmail_leggings",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_chainmail_boots",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_sword",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_axe",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_pickaxe",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_shovel",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_hoe",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_knife",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_shears",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_fishing_rod",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_helmet",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_chestplate",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_leggings",
+      "required": false
+    },
+    {
+      "id": "galvanized:galvanized_steel_boots",
+      "required": false
     }
   ]
 }

@@ -1,0 +1,91 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "tag": "create_alexscaves_compat:scrap_metal"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "item": "alexscaves:depth_charge"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        },
+        {
+          "item": "minecraft:tnt"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        },
+        {
+          "tag": "create_alexscaves_compat:scrap_metal"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_depth_charge"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_alexscaves_compat:incomplete_depth_charge"
+  }
+}

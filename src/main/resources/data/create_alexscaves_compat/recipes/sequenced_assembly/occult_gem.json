@@ -1,0 +1,81 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "minecraft:emerald"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "item": "alexscaves:occult_gem"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        },
+        {
+          "item": "minecraft:redstone"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        },
+        {
+          "item": "alexscaves:pure_darkness"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_occult_gem"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_alexscaves_compat:incomplete_occult_gem"
+  }
+}

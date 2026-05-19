@@ -1,0 +1,19 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "alexscaves:forsaken_idol"
+    }
+  ],
+  "processingTime": 250,
+  "results": [
+    {
+      "item": "alexscaves:occult_gem"
+    },
+    {
+      "chance": 0.8,
+      "count": 3,
+      "item": "alexscaves:thornwood_branch"
+    }
+  ]
+}

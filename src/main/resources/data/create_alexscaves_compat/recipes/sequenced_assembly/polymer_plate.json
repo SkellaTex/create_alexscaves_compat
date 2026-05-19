@@ -1,0 +1,78 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:iron_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "item": "alexscaves:polymer_plate"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        },
+        {
+          "item": "alexscaves:radon_bottle"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        },
+        {
+          "item": "alexscaves:toxic_paste"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        },
+        {
+          "item": "alexscaves:sulfur_dust"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_polymer_plate"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_alexscaves_compat:incomplete_polymer_plate"
+  }
+}

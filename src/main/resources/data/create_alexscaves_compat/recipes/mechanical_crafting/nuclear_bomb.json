@@ -1,0 +1,25 @@
+{
+  "type": "create:mechanical_crafting",
+  "key": {
+    "A": {
+      "item": "minecraft:iron_block"
+    },
+    "F": {
+      "item": "alexscaves:fissile_core"
+    },
+    "C": {
+      "item": "alexscaves:uranium_rod"
+    },
+    "G": {
+      "item": "alexscaves:block_of_uranium"
+    }
+  },
+  "pattern": [
+    "AFA",
+    "CGC",
+    "AFA"
+  ],
+  "result": {
+    "item": "alexscaves:nuclear_bomb"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "alexscaves:cinder_brick"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 80,
+      "item": "alexscaves:charred_remnant"
+    },
+    {
+      "chance": 10,
+      "item": "alexscaves:uranium"
+    },
+    {
+      "chance": 5,
+      "item": "create:iron_sheet"
+    },
+    {
+      "chance": 5,
+      "item": "alexscaves:cinder_brick"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        },
+        {
+          "item": "create:iron_sheet"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        },
+        {
+          "item": "alexscaves:uranium"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        },
+        {
+          "item": "alexscaves:uranium"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        }
+      ]
+    },
+    {
+      "type": "create:filling",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        },
+        {
+          "amount": 250,
+          "fluid": "alexscaves:acid",
+          "nbt": {}
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_charred_remnant"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_alexscaves_compat:incomplete_charred_remnant"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "create:iron_sheet"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "item": "alexscaves:notor_gizmo"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+        },
+        {
+          "item": "alexscaves:raw_scarlet_neodymium"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+        },
+        {
+          "item": "alexscaves:raw_azure_neodymium"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+        },
+        {
+          "item": "minecraft:glass_pane"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_alexscaves_compat:incomplete_notor_gizmo"
+  }
+}

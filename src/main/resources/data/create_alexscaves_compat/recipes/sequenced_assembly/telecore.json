@@ -1,0 +1,71 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "alexscaves:scarlet_neodymium_ingot"
+  },
+  "loops": 1,
+  "results": [
+    {
+      "chance": 90,
+      "item": "alexscaves:telecore"
+    },
+    {
+      "chance": 5,
+      "item": "alexscaves:scarlet_neodymium_ingot"
+    },
+    {
+      "chance": 5,
+      "item": "alexscaves:azure_neodymium_ingot"
+    }
+  ],
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_telecore"
+        },
+        {
+          "item": "alexscaves:azure_neodymium_ingot"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_telecore"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_telecore"
+        },
+        {
+          "item": "alexscaves:energized_galena_neutral"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_telecore"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "create_alexscaves_compat:incomplete_telecore"
+        }
+      ],
+      "results": [
+        {
+          "item": "create_alexscaves_compat:incomplete_telecore"
+        }
+      ]
+    }
+  ],
+  "transitionalItem": {
+    "item": "create_alexscaves_compat:incomplete_telecore"
+  }
+}

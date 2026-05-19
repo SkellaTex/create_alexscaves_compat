@@ -1,4 +1,10 @@
 {
   "create_alexscaves_compat.recipe.fan_corroding": "Bulk Corroding",
-  "create.recipe.fan_corroding.fan": "Fan behind Acid"
+  "create.recipe.fan_corroding.fan": "Fan behind Acid",
+  "item.create_alexscaves_compat.incomplete_notor_gizmo": "Incomplete Notor Gizmo",
+  "item.create_alexscaves_compat.incomplete_charred_remnant": "Incomplete Charred  Remnant",
+  "item.create_alexscaves_compat.incomplete_depth_charge": "Incomplete Depth Charge",
+  "item.create_alexscaves_compat.incomplete_occult_gem": "Incomplete Occult Gem",
+  "item.create_alexscaves_compat.incomplete_polymer_plate": "Incomplete Polymer Plate",
+  "item.create_alexscaves_compat.incomplete_telecore": "Incomplete Telecore"
 }

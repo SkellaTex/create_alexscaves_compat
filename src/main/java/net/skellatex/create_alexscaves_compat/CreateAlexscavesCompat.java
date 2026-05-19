@@ -19,6 +19,7 @@ import net.minecraftforge.forgespi.locating.IModFile;
 import net.minecraftforge.registries.RegisterEvent;
 import net.skellatex.create_alexscaves_compat.recipe.CACFanProcessing;
 import net.skellatex.create_alexscaves_compat.recipe.CACRecipeTypes;
+import net.skellatex.create_alexscaves_compat.registry.CACItems;
 import net.skellatex.create_alexscaves_compat.tags.CACTags;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -41,6 +42,7 @@ public class CreateAlexscavesCompat {
 
         CACRecipeTypes.register(modEventBus);
         CACTags.setRegister();
+        CACItems.register(modEventBus);
 
         MinecraftForge.EVENT_BUS.register(this);
         modEventBus.addListener(CreateAlexscavesCompat::onRegister);
