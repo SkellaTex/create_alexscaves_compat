@@ -12,7 +12,7 @@
       "tag": "forge:plates/gold"
     },
     "F": {
-      "tag": "create_new_age:nuclear/is_nuclear_fuel"
+      "tag": "create_new_age:nuclear/fuel"
     },
     "C": {
       "item": "create_new_age:reactor_casing"
